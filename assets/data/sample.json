@@ -1,0 +1,202 @@
+{
+  "status": true,
+  "statuscode": 200,
+  "message": "Data Fetched Successfully",
+  "employeedetails": null,
+  "leavetypelist": null,
+  "breaktypelist": null,
+  "leavehistoryreportdetails": null,
+  "dashboard": null,
+  "usercurrentleavebalance": null,
+  "incharge_emp_list": null,
+  "master_holidays_list": null,
+  "attendanceemployeeslist": null,
+  "getEmployeeWorkingHoursReport": [
+    {
+      "dates": "2026-05-01",
+      "inTime": "--:--",
+      "outTime": "--:--",
+      "timeDiff": "--:--"
+    },
+    {
+      "dates": "2026-05-02",
+      "inTime": "10:45:12",
+      "outTime": "16:55:23",
+      "timeDiff": "06:10:11"
+    },
+    {
+      "dates": "2026-05-03",
+      "inTime": "--:--",
+      "outTime": "--:--",
+      "timeDiff": "--:--"
+    },
+    {
+      "dates": "2026-05-04",
+      "inTime": "10:49:18",
+      "outTime": "16:56:24",
+      "timeDiff": "06:07:06"
+    },
+    {
+      "dates": "2026-05-05",
+      "inTime": "11:00:00",
+      "outTime": "16:55:35",
+      "timeDiff": "05:55:35"
+    },
+    {
+      "dates": "2026-05-06",
+      "inTime": "10:59:31",
+      "outTime": "16:57:05",
+      "timeDiff": "05:57:34"
+    },
+    {
+      "dates": "2026-05-07",
+      "inTime": "10:53:12",
+      "outTime": "16:53:22",
+      "timeDiff": "06:00:10"
+    },
+    {
+      "dates": "2026-05-08",
+      "inTime": "11:19:30",
+      "outTime": "16:51:01",
+      "timeDiff": "05:31:31"
+    },
+    {
+      "dates": "2026-05-09",
+      "inTime": "--:--",
+      "outTime": "--:--",
+      "timeDiff": "--:--"
+    },
+    {
+      "dates": "2026-05-10",
+      "inTime": "--:--",
+      "outTime": "--:--",
+      "timeDiff": "--:--"
+    },
+    {
+      "dates": "2026-05-11",
+      "inTime": "10:33:47",
+      "outTime": "16:55:45",
+      "timeDiff": "06:21:58"
+    },
+    {
+      "dates": "2026-05-12",
+      "inTime": "10:35:53",
+      "outTime": "16:51:17",
+      "timeDiff": "06:15:24"
+    },
+    {
+      "dates": "2026-05-13",
+      "inTime": "10:10:00",
+      "outTime": "16:53:11",
+      "timeDiff": "06:43:11"
+    },
+    {
+      "dates": "2026-05-14",
+      "inTime": "10:27:52",
+      "outTime": "16:59:08",
+      "timeDiff": "06:31:16"
+    },
+    {
+      "dates": "2026-05-15",
+      "inTime": "10:28:25",
+      "outTime": "17:11:24",
+      "timeDiff": "06:42:59"
+    },
+    {
+      "dates": "2026-05-16",
+      "inTime": "10:31:11",
+      "outTime": "16:55:49",
+      "timeDiff": "06:24:38"
+    },
+    {
+      "dates": "2026-05-17",
+      "inTime": "--:--",
+      "outTime": "--:--",
+      "timeDiff": "--:--"
+    },
+    {
+      "dates": "2026-05-18",
+      "inTime": "10:42:31",
+      "outTime": "17:02:29",
+      "timeDiff": "06:19:58"
+    },
+    {
+      "dates": "2026-05-19",
+      "inTime": "10:26:22",
+      "outTime": "16:58:13",
+      "timeDiff": "06:31:51"
+    },
+    {
+      "dates": "2026-05-20",
+      "inTime": "10:37:06",
+      "outTime": "16:53:49",
+      "timeDiff": "06:16:43"
+    },
+    {
+      "dates": "2026-05-21",
+      "inTime": "10:33:44",
+      "outTime": "16:58:08",
+      "timeDiff": "06:24:24"
+    },
+    {
+      "dates": "2026-05-22",
+      "inTime": "10:31:07",
+      "outTime": "17:08:29",
+      "timeDiff": "06:37:22"
+    },
+    {
+      "dates": "2026-05-23",
+      "inTime": "10:14:55",
+      "outTime": "16:53:43",
+      "timeDiff": "06:38:48"
+    },
+    {
+      "dates": "2026-05-24",
+      "inTime": "--:--",
+      "outTime": "--:--",
+      "timeDiff": "--:--"
+    },
+    {
+      "dates": "2026-05-25",
+      "inTime": "10:36:30",
+      "outTime": "17:25:10",
+      "timeDiff": "06:48:40"
+    },
+    {
+      "dates": "2026-05-26",
+      "inTime": "10:51:40",
+      "outTime": "--:--",
+      "timeDiff": "--:--"
+    },
+    {
+      "dates": "2026-05-27",
+      "inTime": "--:--",
+      "outTime": "--:--",
+      "timeDiff": "--:--"
+    },
+    {
+      "dates": "2026-05-28",
+      "inTime": "--:--",
+      "outTime": "--:--",
+      "timeDiff": "--:--"
+    },
+    {
+      "dates": "2026-05-29",
+      "inTime": "--:--",
+      "outTime": "--:--",
+      "timeDiff": "--:--"
+    },
+    {
+      "dates": "2026-05-30",
+      "inTime": "--:--",
+      "outTime": "--:--",
+      "timeDiff": "--:--"
+    },
+    {
+      "dates": "2026-05-31",
+      "inTime": "--:--",
+      "outTime": "--:--",
+      "timeDiff": "--:--"
+    }
+  ]
+}
